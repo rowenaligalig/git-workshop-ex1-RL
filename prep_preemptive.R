@@ -41,7 +41,7 @@ inputDir <- "C:/Users/rligalig/Thesis/DATA-main/CHAP1/Landis-II-BDA_model-main/i
 
 areaName    <- "mixedwood-042-51"
 scenario    <- "baseline"
-simDuration <- 100L
+simDuration <- 10L #change to much faster simduration
 t0          <- 2020L
 seeds       <- c(1001L)
 
