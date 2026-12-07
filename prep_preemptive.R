@@ -45,7 +45,7 @@ simDuration <- 100L
 t0          <- 2020L
 seeds       <- c(1001L)
 
-cropped          <- FALSE
+cropped          <- TRUE # TRUE = small test area
 smoothAgeClasses <- TRUE
 wind             <- TRUE
 BDA              <- TRUE
