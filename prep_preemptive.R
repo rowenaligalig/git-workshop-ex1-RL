@@ -49,7 +49,7 @@ cropped          <- TRUE # TRUE = small test area
 smoothAgeClasses <- TRUE
 wind             <- TRUE
 BDA              <- TRUE
-fire             <- FALSE   # FALSE = fire not simulated at all
+fire             <- TRUE #include fire
 harvest          <- TRUE
 
 forcsDMFile <- paste0("ForCS_DM_", areaName, "_baseline.txt")
